@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — MyGamingTips</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.7;
+      color: #1a1a2e;
+      background: #f5f5f7;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+    }
+    h1 {
+      color: #6c2bd9;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      color: #2d2d44;
+      font-size: 20px;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #ede7f6;
+      padding-bottom: 6px;
+    }
+    h3 { color: #4527a0; font-size: 16px; margin-top: 20px; margin-bottom: 8px; }
+    p { margin-bottom: 12px; color: #333; }
+    ul { margin-left: 24px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; color: #333; }
+    .meta { color: #666; font-size: 14px; margin-bottom: 24px; }
+    .highlight { background: #f3e5f5; padding: 12px; border-radius: 8px; border-left: 4px solid #6c2bd9; margin: 16px 0; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 13px; }
+    a { color: #6c2bd9; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+    th { background: #f3e5f5; color: #4527a0; font-weight: 600; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Politique de confidentialité</h1>
+  <p class="meta">
+    <strong>Application :</strong> MyGamingTips<br>
+    <strong>Éditeur :</strong> Aiglonse<br>
+    <strong>Dernière mise à jour :</strong> 4 juillet 2026<br>
+    <strong>Contact :</strong> Aiglonse93155@gmail.com
+  </p>
+
+  <div class="highlight">
+    Cette politique décrit comment l'application mobile <strong>MyGamingTips</strong>
+    collecte, utilise et protège vos données personnelles. En utilisant l'application,
+    vous acceptez les pratiques décrites ci-dessous.
+  </div>
+
+  <!-- ==================================================================== -->
+  <h2>1. Données collectées</h2>
+  <!-- ==================================================================== -->
+
+  <p>L'application MyGamingTips collecte les types de données suivants :</p>
+
+  <table>
+    <tr>
+      <th>Type de donnée</th>
+      <th>Exemple</th>
+      <th>Finalité</th>
+    </tr>
+    <tr>
+      <td><strong>Compte utilisateur</strong></td>
+      <td>Adresse e-mail, nom d'affichage, photo de profil (via Google Sign-In)</td>
+      <td>Authentification, personnalisation, identification du contributeur</td>
+    </tr>
+    <tr>
+      <td><strong>Contenu partagé (UGC)</strong></td>
+      <td>URL de vidéos, guides ou liens partagés par l'utilisateur</td>
+      <td>Modération et ajout au catalogue de contenus</td>
+    </tr>
+    <tr>
+      <td><strong>Préférences</strong></td>
+      <td>Jeux favoris, liste de lecture, thème, fond d'écran, pseudo</td>
+      <td>Expérience personnalisée, synchronisation entre appareils</td>
+    </tr>
+    <tr>
+      <td><strong>Abonnement</strong></td>
+      <td>Statut Plus (actif/inactif), formule (mensuelle/annuelle)</td>
+      <td>Gestion de l'abonnement premium, affichage des fonctionnalités</td>
+    </tr>
+    <tr>
+      <td><strong>Statistiques de contribution</strong></td>
+      <td>Nombre de suggestions acceptées, rang dans le classement</td>
+      <td>Classement Top 20 des contributeurs, affichage du rang</td>
+    </tr>
+  </table>
+
+  <h3>Données NON collectées</h3>
+  <ul>
+    <li>❌ Données de localisation GPS</li>
+    <li>❌ Contacts ou carnet d'adresses</li>
+    <li>❌ Messages privés entre utilisateurs</li>
+    <li>❌ Historique de navigation hors application</li>
+    <li>❌ Informations bancaires (les paiements sont traités par Google Play)</li>
+  </ul>
+
+  <!-- ==================================================================== -->
+  <h2>2. Comment nous utilisons vos données</h2>
+  <!-- ==================================================================== -->
+
+  <p>Vos données servent exclusivement à :</p>
+  <ul>
+    <li>Faire fonctionner l'application (authentification, affichage du catalogue)</li>
+    <li>Synchroniser vos favoris et préférences entre vos appareils</li>
+    <li>Vous identifier en tant que contributeur lorsque vous partagez un contenu</li>
+    <li>Calculer et afficher le classement des contributeurs (Top 20)</li>
+    <li>Gérer votre abonnement MyGamingTips Plus</li>
+    <li>Modérer les contenus partagés par la communauté (voir section 6)</li>
+  </ul>
+
+  <!-- ==================================================================== -->
+  <h2>3. Authentification Google</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    L'application utilise <strong>Sign in with Google</strong> via Supabase Auth.
+    Lors de la connexion, Google partage avec l'application :
+  </p>
+  <ul>
+    <li>Votre adresse e-mail Google</li>
+    <li>Votre nom public Google (affiché comme nom par défaut, modifiable)</li>
+    <li>Votre photo de profil Google (utilisable comme avatar, modifiable)</li>
+  </ul>
+  <p>
+    Nous ne demandons <strong>aucun autre accès</strong> à votre compte Google
+    (pas d'accès aux contacts, Drive, calendrier, etc.).
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>4. Hébergement et prestataires</h2>
+  <!-- ==================================================================== -->
+
+  <p>Les données sont hébergées chez les prestataires suivants :</p>
+
+  <table>
+    <tr>
+      <th>Prestataire</th>
+      <th>Service</th>
+      <th>Données traitées</th>
+      <th>Région</th>
+    </tr>
+    <tr>
+      <td><strong>Supabase</strong></td>
+      <td>Base de données, authentification</td>
+      <td>Comptes, profils, contenus, favoris, abonnements</td>
+      <td>UE (Francfort, Allemagne)</td>
+    </tr>
+    <tr>
+      <td><strong>Google Play</strong></td>
+      <td>Billing (abonnements)</td>
+      <td>Statut d'abonnement (le paiement est traité par Google)</td>
+      <td>Mondial</td>
+    </tr>
+    <tr>
+      <td><strong>Google AdMob</strong></td>
+      <td>Publicité (utilisateurs gratuits uniquement)</td>
+      <td>Identifiant publicitaire, données techniques pour la diffusion</td>
+      <td>Mondial</td>
+    </tr>
+  </table>
+
+  <div class="highlight">
+    <strong>Note sur AdMob :</strong> Les utilisateurs ayant un abonnement
+    <strong>MyGamingTips Plus</strong> actif ne voient <strong>aucune publicité</strong>.
+    Le SDK AdMob n'est initialisé que pour les utilisateurs gratuits.
+  </div>
+
+  <!-- ==================================================================== -->
+  <h2>5. Publicité et identifiant publicitaire</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    L'application affiche des bannières publicitaires via Google AdMob pour les
+    utilisateurs <strong>non-abonnés</strong>. AdMob peut collecter :
+  </p>
+  <ul>
+    <li>L'identifiant publicitaire Android (Advertising ID)</li>
+    <li>Des données techniques (modèle d'appareil, version Android, opérateur)</li>
+    <li>Des données de localisation approximative (au niveau du pays/région)</li>
+  </ul>
+  <p>
+    Vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la
+    personnalisation des annonces dans : <strong>Paramètres Android → Google →
+    Annonces</strong>.
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>6. Modération des contenus (UGC)</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    MyGamingTips permet aux utilisateurs de partager des liens (vidéos, guides,
+    articles) qui sont ensuite modérés par l'administrateur avant publication.
+  </p>
+
+  <h3>Règles de la communauté</h3>
+  <ul>
+    <li>Les contenus doivent être en rapport avec les jeux vidéo</li>
+    <li>Pas de spam, phishing, malware ou contenu malveillant</li>
+    <li>Pas de contenu inapproprié (violence extrême, contenu adulte, haine)</li>
+    <li>Pas de hors-sujet (politique, publicité non-gaming)</li>
+  </ul>
+
+  <h3>Modération par IA</h3>
+  <p>
+    Un assistant d'IA local (Sentinelle) analyse les suggestions pour aider
+    l'administrateur à décider. L'IA <strong>ne valide jamais seule</strong> :
+    elle fournit une recommandation, et c'est l'administrateur qui prend la
+    décision finale.
+  </p>
+
+  <h3>Sanctions</h3>
+  <p>
+    Les utilisateurs enfreignant les règles peuvent être bannis. Leurs contenus
+    partagés sont supprimés du catalogue.
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>7. Conservation et suppression des données</h2>
+  <!-- ==================================================================== -->
+
+  <ul>
+    <li><strong>Compte actif :</strong> vos données sont conservées tant que votre compte est actif</li>
+    <li><strong>Abonnement :</strong> les données d'abonnement sont conservées pendant la durée de l'abonnement + 30 jours</li>
+    <li><strong>Demande de suppression :</strong> vous pouvez demander la suppression de votre compte et de vos données à tout moment par e-mail (<a href="mailto:Aiglonse93155@gmail.com">Aiglonse93155@gmail.com</a>)</li>
+    <li><strong>Compte banni :</strong> les données sont conservées 90 jours puis supprimées</li>
+  </ul>
+
+  <!-- ==================================================================== -->
+  <h2>8. Vos droits (RGPD / CCPA)</h2>
+  <!-- ==================================================================== -->
+
+  <p>Conformément au RGPD (Union européenne) et au CCPA (Californie), vous disposez des droits suivants :</p>
+  <ul>
+    <li><strong>Accès :</strong> demander une copie de vos données personnelles</li>
+    <li><strong>Rectification :</strong> corriger des données inexactes</li>
+    <li><strong>Suppression :</strong> demander l'effacement de vos données (« droit à l'oubli »)</li>
+    <li><strong>Portabilité :</strong> recevoir vos données dans un format structuré</li>
+    <li><strong>Opposition :</strong> vous opposer au traitement de vos données</li>
+    <li><strong>Réclamation :</strong> déposer une plainte auprès de votre autorité de protection des données</li>
+  </ul>
+  <p>
+    Pour exercer ces droits, contactez-nous par e-mail :
+    <a href="mailto:Aiglonse93155@gmail.com">Aiglonse93155@gmail.com</a>.
+    Nous répondons dans un délai maximum de 30 jours.
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>9. Sécurité</h2>
+  <!-- ==================================================================== -->
+
+  <ul>
+    <li>Les mots de passe sont hachés (bcrypt) — jamais stockés en clair</li>
+    <li>L'authentification utilise des jetons JWT signés (validité 15 minutes)</li>
+    <li>La base de données est protégée par RLS (Row Level Security) — un utilisateur ne peut accéder qu'à ses propres données</li>
+    <li>Toutes les communications sont chiffrées (HTTPS / TLS)</li>
+    <li>Les clés sensibles (service_role) ne sont JAMAIS embarquées dans l'app mobile</li>
+  </ul>
+
+  <!-- ==================================================================== -->
+  <h2>10. Enfants</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    L'application MyGamingTips n'est pas destinée aux enfants de moins de 13 ans.
+    Nous ne collectons pas sciemment de données personnelles d'enfants. Si vous
+    pensez qu'un enfant nous a fourni des données, contactez-nous pour les supprimer.
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>11. Modifications de cette politique</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    Cette politique peut être mise à jour. En cas de changement important, nous
+    vous en informerons par notification dans l'application ou par e-mail. La date
+    de dernière mise à jour est indiquée en haut de cette page.
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>12. Contact</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    Pour toute question concernant cette politique de confidentialité ou vos
+    données personnelles :
+  </p>
+  <ul>
+    <li>📧 E-mail : <a href="mailto:Aiglonse93155@gmail.com">Aiglonse93155@gmail.com</a></li>
+  </ul>
+
+  <div class="footer">
+    © 2026 MyGamingTips — Aiglonse. Tous droits réservés.<br>
+    Document hébergé sur GitHub Pages.
+  </div>
+
+</div>
+</body>
+</html>
