@@ -54,7 +54,7 @@
   <p class="meta">
     <strong>Application :</strong> MyGamingTips<br>
     <strong>Éditeur :</strong> Aiglonse<br>
-    <strong>Dernière mise à jour :</strong> 4 juillet 2026<br>
+    <strong>Dernière mise à jour :</strong> 9 juillet 2026<br>
     <strong>Contact :</strong> Aiglonse93155@gmail.com
   </p>
 
@@ -203,7 +203,46 @@
   </p>
 
   <!-- ==================================================================== -->
-  <h2>6. Modération des contenus (UGC)</h2>
+  <h2>6. Utilisation de YouTube et API Google</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    MyGamingTips utilise l'API <strong>YouTube Data API v3</strong> pour récupérer
+    les métadonnées des vidéos (titre, date de publication, nombre de vues, miniature).
+  </p>
+  <ul>
+    <li><strong>Données récupérées :</strong> titre, description, date de publication, vues, likes, miniature, langue de la vidéo</li>
+    <li><strong>Usage :</strong> affichage dans le catalogue, analyse par l'IA Sentinelle, vérification des dates par le bot Check</li>
+    <li><strong>Stockage :</strong> les métadonnées sont stockées dans Supabase pour l'affichage hors ligne</li>
+    <li><strong>Aucune donnée YouTube personnelle</strong> de l'utilisateur n'est collectée (pas d'historique de visionnage, pas de compte YouTube lié)</li>
+  </ul>
+  <p>
+    L'utilisation de l'API YouTube Data API v3 est soumise aux
+    <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" target="_blank">conditions d'utilisation des services API de YouTube</a>.
+  </p>
+  <p>
+    Les miniatures YouTube sont affichées conformément aux
+    <a href="https://www.youtube.com/t/terms" target="_blank">conditions d'utilisation de YouTube</a>.
+    MyGamingTips ne rediffuse pas les vidéos elles-mêmes — seuls des liens vers les
+    vidéos originales sont fournis.
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>7. Liens vers les politiques de confidentialité des prestataires</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    MyGamingTips utilise des services tiers qui ont leurs propres politiques de
+    confidentialité. Nous vous invitons à les consulter :
+  </p>
+  <ul>
+    <li>🔗 <a href="https://policies.google.com/privacy" target="_blank">Politique de confidentialité Google</a> (Google Play Billing, AdMob, Sign in with Google)</li>
+    <li>🔗 <a href="https://support.google.com/googleplay/android-developer/answer/10144311" target="_blank">Règles relatives aux données Google Play</a></li>
+    <li>🔗 <a href="https://supabase.com/privacy" target="_blank">Politique de confidentialité Supabase</a> (base de données, authentification)</li>
+  </ul>
+
+  <!-- ==================================================================== -->
+  <h2>8. Modération des contenus (UGC)</h2>
   <!-- ==================================================================== -->
 
   <p>
@@ -234,18 +273,49 @@
   </p>
 
   <!-- ==================================================================== -->
-  <h2>7. Conservation et suppression des données</h2>
+  <h2>9. Règles relatives à la suppression des données</h2>
   <!-- ==================================================================== -->
 
+  <p>
+    Nous nous engageons à vous permettre de contrôler vos données. Voici nos
+    règles relatives à la suppression :
+  </p>
+
+  <h3>Suppression à la demande</h3>
   <ul>
-    <li><strong>Compte actif :</strong> vos données sont conservées tant que votre compte est actif</li>
-    <li><strong>Abonnement :</strong> les données d'abonnement sont conservées pendant la durée de l'abonnement + 30 jours</li>
-    <li><strong>Demande de suppression :</strong> vous pouvez demander la suppression de votre compte et de vos données à tout moment par e-mail (<a href="mailto:Aiglonse93155@gmail.com">Aiglonse93155@gmail.com</a>)</li>
-    <li><strong>Compte banni :</strong> les données sont conservées 90 jours puis supprimées</li>
+    <li>Vous pouvez demander à tout moment la <strong>suppression complète</strong> de votre compte et de toutes vos données associées</li>
+    <li>La demande doit être envoyée par e-mail à <a href="mailto:Aiglonse93155@gmail.com">Aiglonse93155@gmail.com</a></li>
+    <li>Nous traitons les demandes de suppression dans un délai maximum de <strong>30 jours</strong></li>
+    <li>Une confirmation vous sera envoyée une fois la suppression effectuée</li>
   </ul>
 
+  <h3>Suppression automatique</h3>
+  <ul>
+    <li><strong>Compte actif :</strong> les données sont conservées tant que le compte est actif</li>
+    <li><strong>Abonnement expiré :</strong> les données d'abonnement sont conservées pendant la durée de l'abonnement + 30 jours, puis supprimées</li>
+    <li><strong>Compte banni :</strong> les données sont conservées 90 jours à des fins de traçabilité, puis supprimées</li>
+    <li><strong>Inactivité prolongée :</strong> les comptes inactifs pendant plus de 24 mois peuvent être supprimés après notification par e-mail</li>
+  </ul>
+
+  <h3>Données supprimées</h3>
+  <p>
+    Une demande de suppression inclut :
+  </p>
+  <ul>
+    <li>Profil (pseudo, avatar, préférences)</li>
+    <li>Favoris (jeux, contenus, playlist)</li>
+    <li>Suggestions partagées (et leur statut de modération)</li>
+    <li>Statut d'abonnement Plus</li>
+    <li>Classement dans le Top 20 des contributeurs</li>
+  </ul>
+  <p>
+    <strong>Note :</strong> les contenus que vous avez partagés et qui ont été
+    validés par l'administrateur restent dans le catalogue public (ils ne contiennent
+    plus votre identité après suppression de votre compte).
+  </p>
+
   <!-- ==================================================================== -->
-  <h2>8. Vos droits (RGPD / CCPA)</h2>
+  <h2>10. Vos droits (RGPD / CCPA)</h2>
   <!-- ==================================================================== -->
 
   <p>Conformément au RGPD (Union européenne) et au CCPA (Californie), vous disposez des droits suivants :</p>
@@ -264,7 +334,7 @@
   </p>
 
   <!-- ==================================================================== -->
-  <h2>9. Sécurité</h2>
+  <h2>11. Sécurité</h2>
   <!-- ==================================================================== -->
 
   <ul>
@@ -276,7 +346,7 @@
   </ul>
 
   <!-- ==================================================================== -->
-  <h2>10. Enfants</h2>
+  <h2>12. Enfants</h2>
   <!-- ==================================================================== -->
 
   <p>
@@ -286,7 +356,7 @@
   </p>
 
   <!-- ==================================================================== -->
-  <h2>11. Modifications de cette politique</h2>
+  <h2>13. Modifications de cette politique</h2>
   <!-- ==================================================================== -->
 
   <p>
@@ -296,7 +366,7 @@
   </p>
 
   <!-- ==================================================================== -->
-  <h2>12. Contact</h2>
+  <h2>14. Contact</h2>
   <!-- ==================================================================== -->
 
   <p>
