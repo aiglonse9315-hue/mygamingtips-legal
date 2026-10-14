@@ -54,7 +54,7 @@
   <p class="meta">
     <strong>Application :</strong> MyGamingTips<br>
     <strong>Éditeur :</strong> Aiglonse<br>
-    <strong>Dernière mise à jour :</strong> 9 juillet 2026<br>
+    <strong>Dernière mise à jour :</strong> 14 octobre 2026<br>
     <strong>Contact :</strong> Aiglonse93155@gmail.com
   </p>
 
@@ -339,7 +339,8 @@
 
   <ul>
     <li>Les mots de passe sont hachés (bcrypt) — jamais stockés en clair</li>
-    <li>L'authentification utilise des jetons JWT signés (validité 15 minutes)</li>
+    <li>L'authentification utilise des jetons JWT signés ; ceux de l'administration sont valables 2 heures et renouvelés à l'usage, et la session d'un administrateur humain est limitée à 12 heures après la connexion</li>
+    <li>L'administration tient des journaux de sécurité : date et heure, identifiant de connexion saisi (même s'il ne correspond à aucun compte), adresse IP, navigateur (user-agent) et, pour une session ouverte, son identifiant ; ainsi que la trace des créations, modifications et suppressions des comptes d'administration (dont les changements d'identifiant, jamais le mot de passe). Les connexions à l'administration, y compris celles qui échouent ou sont bloquées, et les actions des administrateurs sont archivées chaque mois, regroupées par année et conservées pour l'année en cours et les 2 années précédentes (2 à 3 ans selon la date) ; à l'archivage, un identifiant saisi qui ne correspond à aucun compte est remplacé par « (inconnu) ». Les autres accès refusés (jeton absent, faux ou expiré, compte désactivé, droits insuffisants, requête invalide) et la trace des comptes sont conservés 6 mois</li>
     <li>La base de données est protégée par RLS (Row Level Security) — un utilisateur ne peut accéder qu'à ses propres données</li>
     <li>Toutes les communications sont chiffrées (HTTPS / TLS)</li>
     <li>Les clés sensibles (service_role) ne sont JAMAIS embarquées dans l'app mobile</li>
