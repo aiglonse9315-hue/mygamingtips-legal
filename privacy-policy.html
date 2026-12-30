@@ -42,9 +42,14 @@
     .highlight { background: #f3e5f5; padding: 12px; border-radius: 8px; border-left: 4px solid #6c2bd9; margin: 16px 0; }
     .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 13px; }
     a { color: #6c2bd9; }
+    .tableau { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; margin: 12px 0; }
-    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid #eee; font-size: 14px; }
     th { background: #f3e5f5; color: #4527a0; font-weight: 600; }
+    @media (max-width: 600px) {
+      body { padding: 8px; }
+      .container { padding: 20px 16px; }
+    }
   </style>
 </head>
 <body>
@@ -52,104 +57,149 @@
 
   <h1>Politique de confidentialité</h1>
   <p class="meta">
-    <strong>Application :</strong> MyGamingTips<br>
-    <strong>Éditeur :</strong> Aiglonse<br>
-    <strong>Dernière mise à jour :</strong> 14 octobre 2026<br>
-    <strong>Contact :</strong> Contact@mygamingtips.fr
+    <strong>Applications :</strong> MyGamingTips (Android) et MyGamingTips Desktop (Windows)<br>
+    <strong>Éditeur, responsable de vos données :</strong> Aiglonse<br>
+    <strong>Dernière mise à jour :</strong> 30 décembre 2026<br>
+    <strong>Contact :</strong> <a href="mailto:Contact@mygamingtips.fr">Contact@mygamingtips.fr</a>
   </p>
 
   <div class="highlight">
-    Cette politique décrit comment l'application mobile <strong>MyGamingTips</strong>
-    collecte, utilise et protège vos données personnelles. En utilisant l'application,
-    vous acceptez les pratiques décrites ci-dessous.
+    Cette page dit quelles données nous gardons, pourquoi, combien de temps, et
+    comment les faire effacer. <strong>Pour supprimer votre compte, allez
+    directement à la <a href="#suppression">section 9</a>.</strong>
   </div>
 
   <!-- ==================================================================== -->
-  <h2>1. Données collectées</h2>
+  <h2>1. Les données que nous gardons</h2>
   <!-- ==================================================================== -->
 
-  <p>L'application MyGamingTips collecte les types de données suivants :</p>
-
+  <div class="tableau">
   <table>
     <tr>
-      <th>Type de donnée</th>
-      <th>Exemple</th>
-      <th>Finalité</th>
+      <th>Donnée</th>
+      <th>À quoi elle sert</th>
+      <th>Combien de temps</th>
     </tr>
     <tr>
-      <td><strong>Compte utilisateur</strong></td>
-      <td>Adresse e-mail, nom d'affichage, photo de profil (via Google Sign-In)</td>
-      <td>Authentification, personnalisation, identification du contributeur</td>
+      <td><strong>Compte</strong> : adresse e-mail, nom, photo et numéro de votre compte Google</td>
+      <td>Vous connecter et vous reconnaître d'un appareil à l'autre</td>
+      <td>Tant que votre compte existe</td>
     </tr>
     <tr>
-      <td><strong>Contenu partagé (UGC)</strong></td>
-      <td>URL de vidéos, guides ou liens partagés par l'utilisateur</td>
-      <td>Modération et ajout au catalogue de contenus</td>
+      <td><strong>Connexions</strong> : adresse IP, type d'appareil, dates</td>
+      <td>Protéger les comptes</td>
+      <td>Tant que votre compte existe</td>
     </tr>
     <tr>
-      <td><strong>Préférences</strong></td>
-      <td>Jeux favoris, liste de lecture, thème, fond d'écran, pseudo</td>
-      <td>Expérience personnalisée, synchronisation entre appareils</td>
+      <td><strong>Pseudo</strong></td>
+      <td>Vous nommer dans le classement des contributeurs, que tout le monde peut voir</td>
+      <td>Tant que votre compte existe</td>
     </tr>
     <tr>
-      <td><strong>Abonnement</strong></td>
-      <td>Statut Plus (actif/inactif), formule (mensuelle/annuelle)</td>
-      <td>Gestion de l'abonnement premium, affichage des fonctionnalités</td>
+      <td><strong>Favoris et liste de lecture</strong></td>
+      <td>Les retrouver sur vos appareils</td>
+      <td>Jusqu'à ce que vous les retiriez, ou tant que votre compte existe</td>
     </tr>
     <tr>
-      <td><strong>Statistiques de contribution</strong></td>
-      <td>Nombre de suggestions acceptées, rang dans le classement</td>
-      <td>Classement Top 20 des contributeurs, affichage du rang</td>
+      <td><strong>Partages</strong> : lien, texte envoyé avec lui, date, décision prise</td>
+      <td>Les examiner, puis les publier</td>
+      <td>Tant que votre compte existe ; un contenu publié reste ensuite, sans votre nom (section 9)</td>
+    </tr>
+    <tr>
+      <td><strong>Récompenses</strong> : paliers de partages atteints, place au classement</td>
+      <td>Débloquer vos avantages</td>
+      <td>Tant que votre compte existe</td>
+    </tr>
+    <tr>
+      <td><strong>Abonnement Plus</strong> : formule, dates, statut</td>
+      <td>Vous donner accès aux fonctions Plus</td>
+      <td>Tant que votre compte existe</td>
+    </tr>
+    <tr>
+      <td><strong>Usage de l'application mobile</strong> : ouvertures de l'application, jeux et contenus ouverts, avec la date et la langue préférée de votre profil</td>
+      <td>Savoir ce qui sert, pour améliorer l'application</td>
+      <td>90 jours ; ensuite, des totaux par jour, sans compte</td>
+    </tr>
+    <tr>
+      <td><strong>Jeux ouverts sans abonnement</strong></td>
+      <td>Appliquer la limite de la version gratuite</td>
+      <td>Tant que votre compte existe</td>
+    </tr>
+    <tr>
+      <td><strong>Origine de l'installation</strong> : Play Store, ou lien qui vous y a mené</td>
+      <td>Savoir comment l'application est trouvée</td>
+      <td>Tant que votre compte existe</td>
+    </tr>
+    <tr>
+      <td><strong>Lectures du catalogue</strong> : leur nombre par compte et par adresse IP, et les jeux ouverts dans la journée</td>
+      <td>Empêcher la copie en masse du catalogue</td>
+      <td>Adresse IP : un jour environ ; compte : 3 jours, et 90 jours si une limite a été dépassée</td>
+    </tr>
+    <tr>
+      <td><strong>Messages</strong> : ce que vous nous écrivez par e-mail, et votre adresse</td>
+      <td>Vous répondre, et garder la trace de votre demande</td>
+      <td>2 ans au plus</td>
+    </tr>
+    <tr>
+      <td><strong>Modération</strong> : bannissement, suspension, preuves</td>
+      <td>Faire respecter les règles</td>
+      <td>Voir les sections 8 et 9</td>
     </tr>
   </table>
-
-  <h3>Données NON collectées</h3>
-  <ul>
-    <li>❌ Données de localisation GPS</li>
-    <li>❌ Contacts ou carnet d'adresses</li>
-    <li>❌ Messages privés entre utilisateurs</li>
-    <li>❌ Historique de navigation hors application</li>
-    <li>❌ Informations bancaires (les paiements sont traités par Google Play)</li>
-  </ul>
-
-  <!-- ==================================================================== -->
-  <h2>2. Comment nous utilisons vos données</h2>
-  <!-- ==================================================================== -->
-
-  <p>Vos données servent exclusivement à :</p>
-  <ul>
-    <li>Faire fonctionner l'application (authentification, affichage du catalogue)</li>
-    <li>Synchroniser vos favoris et préférences entre vos appareils</li>
-    <li>Vous identifier en tant que contributeur lorsque vous partagez un contenu</li>
-    <li>Calculer et afficher le classement des contributeurs (Top 20)</li>
-    <li>Gérer votre abonnement MyGamingTips Plus</li>
-    <li>Modérer les contenus partagés par la communauté (voir section 6)</li>
-  </ul>
-
-  <!-- ==================================================================== -->
-  <h2>3. Authentification Google</h2>
-  <!-- ==================================================================== -->
+  </div>
 
   <p>
-    L'application utilise <strong>Sign in with Google</strong> via Supabase Auth.
-    Lors de la connexion, Google partage avec l'application :
+    S'y ajoutent des copies de sécurité de toute la base, faites chaque jour par
+    notre hébergeur et gardées environ 7 jours, et ses journaux techniques,
+    gardés quelques jours. Avant une grosse mise à jour, l'éditeur peut aussi en
+    garder une copie sur son propre serveur (section 4), 3 mois au plus.
   </p>
-  <ul>
-    <li>Votre adresse e-mail Google</li>
-    <li>Votre nom public Google (affiché comme nom par défaut, modifiable)</li>
-    <li>Votre photo de profil Google (utilisable comme avatar, modifiable)</li>
-  </ul>
   <p>
-    Nous ne demandons <strong>aucun autre accès</strong> à votre compte Google
-    (pas d'accès aux contacts, Drive, calendrier, etc.).
+    <strong>Ce qui reste sur votre téléphone</strong> et ne nous est jamais
+    envoyé : thème, fond d'écran, avatar (même tiré de votre galerie),
+    recherches.
+  </p>
+  <p>
+    <strong>Ce que nous ne demandons jamais :</strong> position GPS, contacts,
+    messages privés, historique de navigation hors de l'application, coordonnées
+    bancaires (Google Play traite les paiements).
+  </p>
+
+  <h3>Ce qui nous y autorise (RGPD)</h3>
+  <ul>
+    <li><strong>Le contrat qui nous lie</strong> : votre compte, vos favoris, vos partages, vos récompenses et votre abonnement ne marchent pas sans ces données ;</li>
+    <li><strong>notre intérêt légitime</strong> : la sécurité, la lutte contre les abus, la modération, la mesure de l'usage et la réponse à vos messages.</li>
+  </ul>
+
+  <!-- ==================================================================== -->
+  <h2>2. Ce que les autres voient</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    Votre pseudo et un numéro interne sont visibles de tous dès votre
+    inscription, même si vous ne partagez rien. Votre nombre de partages acceptés
+    l'est aussi, par le classement des contributeurs. On peut aussi savoir quels
+    contenus publiés viennent de vous. Votre pseudo est « Joueur- » suivi de
+    quatre caractères jusqu'à ce que vous le changiez. Votre nom Google, votre
+    photo et votre adresse e-mail ne sont jamais montrés aux autres joueurs.
+  </p>
+
+  <!-- ==================================================================== -->
+  <h2>3. Connexion avec Google</h2>
+  <!-- ==================================================================== -->
+
+  <p>
+    Vous vous connectez avec votre compte Google. Google nous donne alors votre
+    adresse e-mail, votre nom, votre photo et le numéro de votre compte. Nous ne
+    demandons <strong>aucun autre accès</strong> à votre compte Google (contacts,
+    Drive, agenda, etc.).
   </p>
 
   <!-- ==================================================================== -->
   <h2>4. Hébergement et prestataires</h2>
   <!-- ==================================================================== -->
 
-  <p>Les données sont hébergées chez les prestataires suivants :</p>
-
+  <div class="tableau">
   <table>
     <tr>
       <th>Prestataire</th>
@@ -159,47 +209,66 @@
     </tr>
     <tr>
       <td><strong>Supabase</strong></td>
-      <td>Base de données, authentification</td>
-      <td>Comptes, profils, contenus, favoris, abonnements</td>
-      <td>UE (Francfort, Allemagne)</td>
+      <td>Base de données, connexion</td>
+      <td>Toutes celles de la section 1, sauf vos messages</td>
+      <td>Union européenne (Irlande)</td>
     </tr>
     <tr>
-      <td><strong>Google Play</strong></td>
-      <td>Billing (abonnements)</td>
-      <td>Statut d'abonnement (le paiement est traité par Google)</td>
-      <td>Mondial</td>
+      <td><strong>Google</strong></td>
+      <td>Connexion, abonnements (Google Play), publicité (AdMob), vidéos et miniatures (YouTube)</td>
+      <td>Compte Google, achats, identifiant publicitaire, adresse IP</td>
+      <td>Monde entier</td>
     </tr>
     <tr>
-      <td><strong>Google AdMob</strong></td>
-      <td>Publicité (utilisateurs gratuits uniquement)</td>
-      <td>Identifiant publicitaire, données techniques pour la diffusion</td>
-      <td>Mondial</td>
+      <td><strong>Cloudflare</strong></td>
+      <td>Site internet, et avis de nouvelle version de MyGamingTips Desktop</td>
+      <td>Adresse IP</td>
+      <td>Monde entier</td>
+    </tr>
+    <tr>
+      <td><strong>OVHcloud</strong></td>
+      <td>Boîte e-mail de contact</td>
+      <td>Vos messages et votre adresse e-mail</td>
+      <td>Union européenne</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub</strong></td>
+      <td>Cette page</td>
+      <td>Adresse IP</td>
+      <td>Monde entier</td>
     </tr>
   </table>
-
-  <div class="highlight">
-    <strong>Note sur AdMob :</strong> Les utilisateurs ayant un abonnement
-    <strong>MyGamingTips Plus</strong> actif ne voient <strong>aucune publicité</strong>.
-    Le SDK AdMob n'est initialisé que pour les utilisateurs gratuits.
   </div>
+  <p>
+    Un processus automatisé nous aide à modérer. Il tourne sur un serveur de
+    l'éditeur, distinct des prestataires ci-dessus. Ce serveur garde une copie
+    des propositions en attente (pseudo, numéro interne, lien, texte), mise à
+    jour à chaque passage, et un journal de travail de 28 jours.
+  </p>
+  <p>Nous ne vendons pas vos données.</p>
 
   <!-- ==================================================================== -->
   <h2>5. Publicité et identifiant publicitaire</h2>
   <!-- ==================================================================== -->
 
   <p>
-    L'application affiche des bannières publicitaires via Google AdMob pour les
-    utilisateurs <strong>non-abonnés</strong>. AdMob peut collecter :
+    L'application mobile affiche des bannières de Google AdMob aux joueurs
+    <strong>non abonnés</strong>. Les abonnés Plus n'en voient aucune. AdMob
+    démarre avec l'application et peut collecter :
   </p>
   <ul>
-    <li>L'identifiant publicitaire Android (Advertising ID)</li>
-    <li>Des données techniques (modèle d'appareil, version Android, opérateur)</li>
-    <li>Des données de localisation approximative (au niveau du pays/région)</li>
+    <li>l'identifiant publicitaire Android (Advertising ID) ;</li>
+    <li>des données techniques (modèle d'appareil, version d'Android, opérateur) ;</li>
+    <li>l'adresse IP, et la localisation approximative qu'elle permet d'estimer (pays, région).</li>
   </ul>
   <p>
-    Vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la
-    personnalisation des annonces dans : <strong>Paramètres Android → Google →
-    Annonces</strong>.
+    Pour choisir des publicités dans votre langue, nous indiquons à AdMob la
+    langue préférée de votre profil, et rien d'autre de votre compte.
+  </p>
+  <p>
+    Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans :
+    <strong>Paramètres Android → Google → Annonces</strong>. MyGamingTips Desktop
+    n'affiche aucune publicité.
   </p>
 
   <!-- ==================================================================== -->
@@ -212,106 +281,148 @@
   </p>
   <ul>
     <li><strong>Données récupérées :</strong> titre, description, date de publication, vues, likes, miniature, langue de la vidéo</li>
-    <li><strong>Usage :</strong> affichage dans le catalogue, analyse par l'IA Sentinelle, vérification des dates par le bot Check</li>
+    <li><strong>Usage :</strong> affichage dans le catalogue, analyse et vérification des dates par un processus automatisé</li>
     <li><strong>Stockage :</strong> les métadonnées sont stockées dans Supabase pour l'affichage hors ligne</li>
-    <li><strong>Aucune donnée YouTube personnelle</strong> de l'utilisateur n'est collectée (pas d'historique de visionnage, pas de compte YouTube lié)</li>
+    <li><strong>Votre compte YouTube :</strong> nous n'en lisons rien. Nous notons en revanche les contenus que vous ouvrez depuis l'application mobile (section 1)</li>
   </ul>
   <p>
     L'utilisation de l'API YouTube Data API v3 est soumise aux
-    <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" target="_blank">conditions d'utilisation des services API de YouTube</a>.
+    <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" target="_blank" rel="noopener">conditions d'utilisation des services API de YouTube</a>.
   </p>
   <p>
-    Les miniatures YouTube sont affichées conformément aux
-    <a href="https://www.youtube.com/t/terms" target="_blank">conditions d'utilisation de YouTube</a>.
-    MyGamingTips ne rediffuse pas les vidéos elles-mêmes — seuls des liens vers les
-    vidéos originales sont fournis.
+    Les miniatures viennent de YouTube, et MyGamingTips Desktop lit les vidéos avec
+    le lecteur de YouTube : Google voit alors votre adresse IP et peut déposer ses
+    cookies, comme sur son propre site. MyGamingTips ne rediffuse pas les vidéos
+    elles-mêmes ; voir les
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">conditions d'utilisation de YouTube</a>.
   </p>
 
   <!-- ==================================================================== -->
-  <h2>7. Liens vers les politiques de confidentialité des prestataires</h2>
+  <h2>7. MyGamingTips Desktop (Windows)</h2>
   <!-- ==================================================================== -->
 
   <p>
-    MyGamingTips utilise des services tiers qui ont leurs propres politiques de
-    confidentialité. Nous vous invitons à les consulter :
+    L'application Windows utilise le <strong>même compte</strong> et les mêmes
+    favoris que l'application mobile, et vérifie votre abonnement Plus.
   </p>
   <ul>
-    <li>🔗 <a href="https://policies.google.com/privacy" target="_blank">Politique de confidentialité Google</a> (Google Play Billing, AdMob, Sign in with Google)</li>
-    <li>🔗 <a href="https://support.google.com/googleplay/android-developer/answer/10144311" target="_blank">Règles relatives aux données Google Play</a></li>
-    <li>🔗 <a href="https://supabase.com/privacy" target="_blank">Politique de confidentialité Supabase</a> (base de données, authentification)</li>
+    <li><strong>Sur votre PC seulement :</strong> vos réglages, votre session, vos derniers favoris et une copie du catalogue. « Se déconnecter » efface la session et les favoris</li>
+    <li><strong>Vos notes et vos captures</strong> restent dans votre dossier <em>Documents\MyGamingTipsNote</em>. Elles ne nous sont jamais envoyées ; elles restent même si vous supprimez votre compte</li>
+    <li><strong>Avis de nouvelle version :</strong> une fois par jour, l'application lit un petit fichier sur notre site (mygamingtips-site.pages.dev). L'hébergeur du site, Cloudflare, voit alors votre adresse IP, comme pour toute page web</li>
+  </ul>
+
+  <h3>Politiques de confidentialité des prestataires</h3>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a> (connexion, Google Play, AdMob, YouTube)</li>
+    <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a> (base de données, connexion)</li>
+    <li><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a> (site internet)</li>
+    <li><a href="https://www.ovhcloud.com/fr/personal-data-protection/" target="_blank" rel="noopener">OVHcloud</a> (boîte e-mail)</li>
+    <li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub</a> (cette page)</li>
   </ul>
 
   <!-- ==================================================================== -->
-  <h2>8. Modération des contenus (UGC)</h2>
+  <h2>8. Modération des contenus</h2>
   <!-- ==================================================================== -->
 
   <p>
-    MyGamingTips permet aux utilisateurs de partager des liens (vidéos, guides,
-    articles) qui sont ensuite modérés par l'administrateur avant publication.
+    MyGamingTips permet aux joueurs de partager des liens (vidéos, guides,
+    articles). Chaque lien est examiné avant publication. Les règles sont dans nos
+    <a href="terms-of-service.html">conditions d'utilisation</a>, section 3.
   </p>
 
-  <h3>Règles de la communauté</h3>
-  <ul>
-    <li>Les contenus doivent être en rapport avec les jeux vidéo</li>
-    <li>Pas de spam, phishing, malware ou contenu malveillant</li>
-    <li>Pas de contenu inapproprié (violence extrême, contenu adulte, haine)</li>
-    <li>Pas de hors-sujet (politique, publicité non-gaming)</li>
-  </ul>
-
-  <h3>Modération par IA</h3>
+  <h3>L'aide d'un processus automatisé</h3>
   <p>
-    Un assistant d'IA local (Sentinelle) analyse les suggestions pour aider
-    l'administrateur à décider. L'IA <strong>ne valide jamais seule</strong> :
-    elle fournit une recommandation, et c'est l'administrateur qui prend la
-    décision finale.
+    Un processus automatisé tourne sur un serveur de l'éditeur, lit les
+    propositions et donne un avis de confiance. Il <strong>ne publie jamais
+    seul</strong> : une personne décide.
   </p>
 
   <h3>Sanctions</h3>
-  <p>
-    Les utilisateurs enfreignant les règles peuvent être bannis. Leurs contenus
-    partagés sont supprimés du catalogue.
-  </p>
+  <ul>
+    <li><strong>Bannissement :</strong> un compte qui enfreint les règles ne peut plus partager, tant que le bannissement n'est pas levé. Ses contenus déjà publiés ne sont pas retirés pour autant. À partir de la version 1.17.5, l'application prévient le joueur banni, avec le motif et l'adresse pour contester, sauf s'il est banni pour du spam (publicité envoyée en masse, robot ou faux compte)</li>
+    <li><strong>Suspension :</strong> un compte qui copie le catalogue en masse peut perdre l'accès au catalogue ; l'application le lui dit</li>
+    <li><strong>Pour contester :</strong> écrivez à <a href="mailto:Contact@mygamingtips.fr">Contact@mygamingtips.fr</a> depuis l'adresse de votre compte. Une personne relit chaque demande</li>
+  </ul>
+
+  <h3>Ce que nous gardons d'une sanction ou d'un signalement</h3>
+  <ul>
+    <li><strong>Les preuves</strong> (texte et lien partagés) : aussi longtemps que leur ligne du journal ci-dessous, et au plus tard jusqu'à la suppression du compte ; une exception à la section 9</li>
+    <li><strong>Le journal des bannissements</strong> : un numéro interne, la date, la catégorie et le motif, sans nom ni adresse e-mail. Un partage signalé par le processus automatisé y est noté aussi, même sans bannissement : numéro interne, date, vidéo ou page visée, empreintes du texte et du lien. Ce qui vous concerne y est effacé au plus tard 3 ans après la levée du bannissement, la suppression du compte ou le signalement</li>
+    <li><strong>Une suspension</strong> : votre numéro interne et ses dates, effacés au plus tard 3 ans après sa fin, ou après la suppression du compte</li>
+    <li>
+      <strong>L'empreinte du compte Google</strong>, prise au moment du
+      bannissement. C'est une suite de caractères calculée à partir du numéro du
+      compte Google et d'une clé secrète : elle ne permet de retrouver ni ce
+      numéro, ni l'adresse e-mail, ni le nom. Elle sert à une seule chose : si
+      la personne supprime son compte puis revient avec le même compte Google,
+      le bannissement s'applique encore. Restent avec elle la catégorie du
+      bannissement, sa date et celle du départ. Le tout est effacé dès que le
+      bannissement est levé, et au plus tard <strong>3 ans</strong> après la
+      suppression du compte. Nous nous appuyons sur notre intérêt légitime :
+      protéger l'application et ses joueurs des abus répétés. Vous pouvez vous y
+      opposer en nous écrivant. Si votre compte est déjà supprimé,
+      reconnectez-vous d'abord avec le même compte Google : sans cela, nous ne
+      pouvons pas retrouver l'empreinte
+    </li>
+  </ul>
 
   <!-- ==================================================================== -->
-  <h2>9. Règles relatives à la suppression des données</h2>
+  <h2 id="suppression">9. Supprimer votre compte MyGamingTips</h2>
   <!-- ==================================================================== -->
 
+  <div class="highlight">
+    <strong>Depuis l'application mobile</strong> (à partir de la version 1.17.5) :
+    ouvrez votre profil, tout en bas, « Supprimer mon compte ».<br>
+    <strong>Sans l'application :</strong> écrivez à
+    <a href="mailto:Contact@mygamingtips.fr?subject=Supprimer%20mon%20compte">Contact@mygamingtips.fr</a>
+    depuis l'adresse e-mail de votre compte, avec pour objet « Supprimer mon
+    compte ».
+  </div>
   <p>
-    Nous nous engageons à vous permettre de contrôler vos données. Voici nos
-    règles relatives à la suppression :
+    <strong>Vous avez un abonnement Plus ? Arrêtez-le d'abord</strong> dans
+    <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Google Play, « Abonnements »</a> :
+    supprimer votre compte ne l'arrête pas, et Google continuerait à vous le
+    facturer.
   </p>
 
-  <h3>Suppression à la demande</h3>
+  <h3>Quand ?</h3>
   <ul>
-    <li>Vous pouvez demander à tout moment la <strong>suppression complète</strong> de votre compte et de toutes vos données associées</li>
-    <li>La demande doit être envoyée par e-mail à <a href="mailto:Contact@mygamingtips.fr">Contact@mygamingtips.fr</a></li>
-    <li>Nous traitons les demandes de suppression dans un délai maximum de <strong>30 jours</strong></li>
-    <li>Une confirmation vous sera envoyée une fois la suppression effectuée</li>
+    <li><strong>Depuis l'application :</strong> votre compte est effacé 14 jours après votre demande. D'ici là, vous pouvez annuler dans l'application, qui affiche la date. Si votre compte doit d'abord être examiné, il est effacé 30 jours au plus après votre demande</li>
+    <li><strong>Par e-mail :</strong> nous vous écrivons d'abord à l'adresse de votre compte, pour vérifier que la demande vient de vous. Le compte est effacé sous 30 jours, et nous vous le confirmons</li>
   </ul>
+  <p>Un compte effacé ne peut pas être rétabli.</p>
 
-  <h3>Suppression automatique</h3>
-  <ul>
-    <li><strong>Compte actif :</strong> les données sont conservées tant que le compte est actif</li>
-    <li><strong>Abonnement expiré :</strong> les données d'abonnement sont conservées pendant la durée de l'abonnement + 30 jours, puis supprimées</li>
-    <li><strong>Compte banni :</strong> les données sont conservées 90 jours à des fins de traçabilité, puis supprimées</li>
-    <li><strong>Inactivité prolongée :</strong> les comptes inactifs pendant plus de 24 mois peuvent être supprimés après notification par e-mail</li>
-  </ul>
-
-  <h3>Données supprimées</h3>
+  <h3>Ce qui est effacé</h3>
   <p>
-    Une demande de suppression inclut :
+    Votre compte et les données de la section 1 qui y sont liées : vos connexions,
+    votre pseudo, vos favoris et votre liste de lecture, vos partages et leur
+    statut, vos récompenses et votre place au classement, votre abonnement Plus
+    chez nous, votre usage de l'application.
   </p>
+
+  <h3>Ce qui reste, et combien de temps</h3>
   <ul>
-    <li>Profil (pseudo, avatar, préférences)</li>
-    <li>Favoris (jeux, contenus, playlist)</li>
-    <li>Suggestions partagées (et leur statut de modération)</li>
-    <li>Statut d'abonnement Plus</li>
-    <li>Classement dans le Top 20 des contributeurs</li>
+    <li><strong>Vos contenus déjà publiés</strong> restent au catalogue, sans rien qui mène à vous</li>
+    <li><strong>Si vous étiez banni :</strong> l'empreinte de votre compte Google et le journal des bannissements, 3 ans au plus (section 8)</li>
+    <li><strong>Si un de vos partages a été signalé</strong> par le processus automatisé, même sans bannissement : sa ligne dans ce journal, 3 ans au plus (section 8)</li>
+    <li><strong>Une preuve</strong> qui concerne aussi une chaîne ou un site encore à examiner : jusqu'à la décision</li>
+    <li><strong>Des relevés techniques</strong> qui ne portent que votre ancien numéro interne, sans nom ni adresse e-mail : 90 jours pour les lectures refusées, 2 à 3 ans pour les actions de l'administrateur, 3 ans au plus pour une suspension passée</li>
+    <li><strong>Les copies de sécurité</strong> et les journaux techniques de l'hébergeur : environ 7 jours ; la copie de l'éditeur, s'il y en a une, 3 mois au plus</li>
+    <li><strong>Sur un serveur de l'éditeur :</strong> la copie de vos propositions en attente, jusqu'au passage suivant du processus automatisé, et son journal de travail, 28 jours</li>
+    <li><strong>Vos e-mails</strong> et nos réponses : 2 ans au plus</li>
+    <li><strong>Chez Google :</strong> vos achats et votre abonnement, selon les règles de Google</li>
   </ul>
+
+  <h3>Effacer une partie seulement</h3>
   <p>
-    <strong>Note :</strong> les contenus que vous avez partagés et qui ont été
-    validés par l'administrateur restent dans le catalogue public (ils ne contiennent
-    plus votre identité après suppression de votre compte).
+    Vous pouvez retirer vos favoris dans l'application. Pour effacer autre chose
+    en gardant votre compte, écrivez-nous.
+  </p>
+
+  <h3>Comptes inactifs</h3>
+  <p>
+    Un compte inactif depuis plus de 24 mois peut être supprimé, après un e-mail
+    qui vous prévient.
   </p>
 
   <!-- ==================================================================== -->
@@ -322,15 +433,16 @@
   <ul>
     <li><strong>Accès :</strong> demander une copie de vos données personnelles</li>
     <li><strong>Rectification :</strong> corriger des données inexactes</li>
-    <li><strong>Suppression :</strong> demander l'effacement de vos données (« droit à l'oubli »)</li>
+    <li><strong>Suppression :</strong> demander l'effacement de vos données (section 9)</li>
     <li><strong>Portabilité :</strong> recevoir vos données dans un format structuré</li>
-    <li><strong>Opposition :</strong> vous opposer au traitement de vos données</li>
-    <li><strong>Réclamation :</strong> déposer une plainte auprès de votre autorité de protection des données</li>
+    <li><strong>Limitation et opposition :</strong> demander que nous cessions d'utiliser une donnée, notamment celles qui reposent sur notre intérêt légitime</li>
+    <li><strong>Réclamation :</strong> vous plaindre à votre autorité de protection des données ; en France, la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a></li>
   </ul>
   <p>
-    Pour exercer ces droits, contactez-nous par e-mail :
+    Pour exercer ces droits, écrivez-nous depuis l'adresse e-mail de votre compte :
     <a href="mailto:Contact@mygamingtips.fr">Contact@mygamingtips.fr</a>.
-    Nous répondons dans un délai maximum de 30 jours.
+    Nous vous écrivons d'abord à l'adresse de votre compte, pour vérifier que la
+    demande vient de vous. Nous répondons sous 30 jours au plus.
   </p>
 
   <!-- ==================================================================== -->
@@ -338,12 +450,11 @@
   <!-- ==================================================================== -->
 
   <ul>
-    <li>Les mots de passe sont hachés (bcrypt) — jamais stockés en clair</li>
-    <li>L'authentification utilise des jetons JWT signés ; ceux de l'administration sont valables 2 heures et renouvelés à l'usage, et la session d'un administrateur humain est limitée à 12 heures après la connexion</li>
-    <li>L'administration tient des journaux de sécurité : date et heure, identifiant de connexion saisi (même s'il ne correspond à aucun compte), adresse IP, navigateur (user-agent) et, pour une session ouverte, son identifiant ; ainsi que la trace des créations, modifications et suppressions des comptes d'administration (dont les changements d'identifiant, jamais le mot de passe). Les connexions à l'administration, y compris celles qui échouent ou sont bloquées, et les actions des administrateurs sont archivées chaque mois, regroupées par année et conservées pour l'année en cours et les 2 années précédentes (2 à 3 ans selon la date) ; à l'archivage, un identifiant saisi qui ne correspond à aucun compte est remplacé par « (inconnu) ». Les autres accès refusés (jeton absent, faux ou expiré, compte désactivé, droits insuffisants, requête invalide) et la trace des comptes sont conservés 6 mois</li>
-    <li>La base de données est protégée par RLS (Row Level Security) — un utilisateur ne peut accéder qu'à ses propres données</li>
     <li>Toutes les communications sont chiffrées (HTTPS / TLS)</li>
-    <li>Les clés sensibles (service_role) ne sont JAMAIS embarquées dans l'app mobile</li>
+    <li>Chaque joueur ne peut lire et changer que ses propres données (règles d'accès de la base, « RLS »), en dehors de ce qui est public (section 2)</li>
+    <li>Votre mot de passe Google ne passe jamais par nous</li>
+    <li>L'administration tient des journaux de sécurité</li>
+    <li>Les clés secrètes du serveur ne sont jamais embarquées dans les applications</li>
   </ul>
 
   <!-- ==================================================================== -->
@@ -351,9 +462,9 @@
   <!-- ==================================================================== -->
 
   <p>
-    L'application MyGamingTips n'est pas destinée aux enfants de moins de 13 ans.
-    Nous ne collectons pas sciemment de données personnelles d'enfants. Si vous
-    pensez qu'un enfant nous a fourni des données, contactez-nous pour les supprimer.
+    MyGamingTips n'est pas destiné aux enfants de moins de 13 ans. Nous ne
+    collectons pas sciemment de données personnelles d'enfants. Si vous pensez
+    qu'un enfant nous a fourni des données, écrivez-nous pour les supprimer.
   </p>
 
   <!-- ==================================================================== -->
@@ -362,7 +473,7 @@
 
   <p>
     Cette politique peut être mise à jour. En cas de changement important, nous
-    vous en informerons par notification dans l'application ou par e-mail. La date
+    vous en informerons par un message dans l'application ou par e-mail. La date
     de dernière mise à jour est indiquée en haut de cette page.
   </p>
 
@@ -371,12 +482,9 @@
   <!-- ==================================================================== -->
 
   <p>
-    Pour toute question concernant cette politique de confidentialité ou vos
-    données personnelles :
+    Pour toute question sur cette politique ou sur vos données :
+    <a href="mailto:Contact@mygamingtips.fr">Contact@mygamingtips.fr</a>.
   </p>
-  <ul>
-    <li>📧 E-mail : <a href="mailto:Contact@mygamingtips.fr">Contact@mygamingtips.fr</a></li>
-  </ul>
 
   <div class="footer">
     © 2026 MyGamingTips — Aiglonse. Tous droits réservés.<br>
